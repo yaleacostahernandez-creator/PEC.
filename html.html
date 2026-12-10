@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espacios que nos unen - CBTIS No. 5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="barra">
+    <div class="barra-contenido">
+      <a href="#inicio" class="nav-marca">CBTIS No. 5 - PAEC</a>
+      <nav class="nav-enlaces">
+        <a href="#proyecto">Proyecto</a>
+        <a href="#registro">Registro</a>
+        <a href="#organizacion">Organización</a>
+        <a href="#venta">Venta</a>
+        <a href="#diseno">Diseño</a>
+        <a href="#evidencias">Evidencias</a>
+        <a href="#reflexion">Reflexión</a>
+      </nav>
+      <button id="botonPaleta" class="boton boton-claro" type="button">Cambiar tono</button>
+    </div>
+  </header>
+
+  <main class="envoltorio">
+
+    <!-- 1. Portada introductoria -->
+    <section id="inicio" class="portada">
+      <div>
+        <span class="etiqueta-paec">PROYECTO PAEC</span>
+        <h1>Espacios que nos unen</h1>
+        <p class="plantel-linea">Plantel: CBTIS No. 5</p>
+
+        <div class="datos-alumno">
+          <p><strong>Nombre del alumno:</strong> Acosta Hidalgo Yarethzy Amairani y Hernández Santos Liliana</p>
+          <p><strong>Grupo:</strong> 5EV</p>
+          <p><strong>Asignatura:</strong> MODULO IV</p>
+        </div>
+
+        <a href="#proyecto" class="boton enlace-boton">Explorar proyecto</a>
+      </div>
+
+      <div class="foto-portada">
+        <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 4.13.10 PM.jpeg" alt="Estudiantes conviviendo en el CBTIS No. 5" />
+        <p class="nota-pequena">Estudiantes conviviendo en el CBTIS No. 5</p>
+      </div>
+    </section>
+
+    <!-- 2. ¿En qué consiste el proyecto? -->
+    <section id="proyecto" class="bloque">
+      <h2>2. ¿En qué consiste el proyecto?</h2>
+      <p>
+        El proyecto tiene como objetivo promover la creación y acondicionamiento de espacios de convivencia
+        dentro del plantel mediante la participación de estudiantes, docentes, familias y comunidad escolar,
+        aprovechando materiales reutilizables y reciclados para generar lugares agradables, seguros y
+        funcionales donde los estudiantes puedan descansar, realizar tareas, leer, comer, jugar y convivir,
+        favoreciendo la sana convivencia, el sentido de pertenencia y el manejo adecuado de las emociones.
+      </p>
+
+      <div class="columnas-3">
+        <div class="ficha">
+          <h3>Comunidad escolar</h3>
+          <p>Integra el esfuerzo diario de estudiantes, profesores, padres de familia y personal administrativo del CBTIS No. 5.</p>
+        </div>
+        <div class="ficha">
+          <h3>Materiales reciclados</h3>
+          <p>Promueve el acopio de aluminio y materiales reutilizables para financiar y equipar mobiliario funcional.</p>
+        </div>
+        <div class="ficha">
+          <h3>Bienestar y pertenencia</h3>
+          <p>Brinda zonas dignas para estudiar, almorzar, jugar y fortalecer la salud emocional del alumnado.</p>
+        </div>
+      </div>
+
+      <!-- Función JS 1: Mensajes sobre el cuidado de los espacios -->
+      <div class="dinamica">
+        <h3>Recordatorios para cuidar nuestros espacios</h3>
+        <div class="fila-controles">
+          <button id="botonNota" class="boton" type="button">Ver otro consejo</button>
+        </div>
+        <p id="textoNota" class="salida">
+          Mantener limpias las mesas y bancas del plantel refleja el respeto que tenemos por nuestra propia comunidad.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. Registro digital de recolección de latas de aluminio -->
+    <section id="registro" class="bloque">
+      <h2>3. Registro digital de recolección de latas de aluminio</h2>
+      <p>
+        Llevar un registro digital organizado en Excel resulta fundamental para dar seguimiento transparente a las
+        aportaciones de cada salón y carrera, evitar extravíos de material, verificar fechas de entrega y
+        conocer la participación estudiantil en la recolección de latas de aluminio.
+      </p>
+
+      <div class="tabla-caja">
+        <table>
+          <thead>
+            <tr>
+              <th>Grupo</th>
+              <th>Carrera</th>
+              <th>Alumnos que entregaron latas</th>
+              <th>Cantidad de latas recolectadas</th>
+              <th>Fecha de entrega</th>
+              <th>Total acumulado por grupo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1AM</td><td>CIBERSEGURIDAD</td><td>39</td><td>2,340</td><td>16/11/26</td><td>2,340</td></tr>
+            <tr><td>1AV</td><td>CIBERSEGURIDAD</td><td>30</td><td>1,800</td><td>16/11/26</td><td>1,800</td></tr>
+            <tr><td>1BM</td><td>ELECTROMECANICA</td><td>48</td><td>2,880</td><td>16/11/26</td><td>2,880</td></tr>
+            <tr><td>1BV</td><td>ELECTROMECANICA</td><td>40</td><td>2,400</td><td>16/11/26</td><td>2,400</td></tr>
+            <tr><td>1CM</td><td>ENFERMERIA GENERAL</td><td>48</td><td>2,880</td><td>16/11/26</td><td>2,880</td></tr>
+            <tr><td>1CV</td><td>ENFERMERIA GENERAL</td><td>35</td><td>2,100</td><td>16/11/26</td><td>2,100</td></tr>
+            <tr><td>1DM</td><td>INTELIGENCIA DE NEGOCIOS</td><td>48</td><td>2,880</td><td>16/11/26</td><td>2,880</td></tr>
+            <tr><td>1DV</td><td>INTELIGENCIA DE NEGOCIOS</td><td>42</td><td>2,520</td><td>16/11/26</td><td>2,520</td></tr>
+            <tr><td>1EM</td><td>LABORATORISTA QUIMICO</td><td>40</td><td>2,400</td><td>16/11/26</td><td>2,400</td></tr>
+            <tr><td>1EV</td><td>LABORATORISTA QUIMICO</td><td>44</td><td>2,640</td><td>16/11/26</td><td>2,640</td></tr>
+            <tr><td>1FM</td><td>PRODUCCION DE PRENDAS DE VESTIR</td><td>28</td><td>1,680</td><td>16/11/26</td><td>1,680</td></tr>
+            <tr><td>3AM</td><td>CONTABILIDAD</td><td>30</td><td>1,800</td><td>16/11/26</td><td>1,800</td></tr>
+            <tr><td>3AV</td><td>CONTABILIDAD</td><td>28</td><td>1,680</td><td>16/11/26</td><td>1,680</td></tr>
+            <tr><td>3BM</td><td>ELECTROMECANICA</td><td>39</td><td>2,340</td><td>16/11/26</td><td>2,340</td></tr>
+            <tr><td>3BV</td><td>ELECTROMECANICA</td><td>25</td><td>1,500</td><td>16/11/26</td><td>1,500</td></tr>
+            <tr><td>3CM</td><td>ENFERMERIA GENERAL</td><td>25</td><td>1,500</td><td>16/11/26</td><td>1,500</td></tr>
+            <tr><td>3CV</td><td>ENFERMERIA GENERAL</td><td>42</td><td>2,520</td><td>16/11/26</td><td>2,520</td></tr>
+            <tr><td>3DM</td><td>LABORATORISTA QUIMICO</td><td>30</td><td>1,800</td><td>16/11/26</td><td>1,800</td></tr>
+            <tr><td>3DV</td><td>LABORATORISTA QUIMICO</td><td>24</td><td>1,440</td><td>16/11/26</td><td>1,440</td></tr>
+            <tr><td>3EM</td><td>PROGRAMACION</td><td>20</td><td>1,200</td><td>16/11/26</td><td>1,200</td></tr>
+            <tr><td>3EV</td><td>PROGRAMACION</td><td>20</td><td>1,200</td><td>16/11/26</td><td>1,200</td></tr>
+            <tr><td>3FM</td><td>SECRETARIADO EJECUTIVO BILINGÜE</td><td>22</td><td>1,320</td><td>16/11/26</td><td>1,320</td></tr>
+            <tr><td>5AM</td><td>CONTABILIDAD</td><td>29</td><td>1,740</td><td>16/11/26</td><td>1,740</td></tr>
+            <tr><td>5AV</td><td>CONTABILIDAD</td><td>14</td><td>840</td><td>16/11/26</td><td>840</td></tr>
+            <tr><td>5BM</td><td>ELECTROMECANICA</td><td>17</td><td>1,020</td><td>16/11/26</td><td>1,020</td></tr>
+            <tr><td>5BV</td><td>ELECTROMECANICA</td><td>24</td><td>1,440</td><td>16/11/26</td><td>1,440</td></tr>
+            <tr><td>5CM</td><td>ENFERMERIA GENERAL</td><td>9</td><td>540</td><td>16/11/26</td><td>540</td></tr>
+            <tr><td>5CV</td><td>ENFERMERIA GENERAL</td><td>7</td><td>420</td><td>16/11/26</td><td>420</td></tr>
+            <tr><td>5DM</td><td>LABORATORISTA QUIMICO</td><td>3</td><td>180</td><td>16/11/26</td><td>180</td></tr>
+            <tr><td>5DV</td><td>LABORATORISTA QUIMICO</td><td>32</td><td>1,920</td><td>16/11/26</td><td>1,920</td></tr>
+            <tr><td>5EM</td><td>PROGRAMACION</td><td>44</td><td>2,640</td><td>16/11/26</td><td>2,640</td></tr>
+            <tr><td>5EV</td><td>PROGRAMACION</td><td>32</td><td>1,920</td><td>16/11/26</td><td>1,920</td></tr>
+            <tr><td>5FM</td><td>SECRETARIADO EJECUTIVO BILINGÜE</td><td>39</td><td>2,340</td><td>16/11/26</td><td>2,340</td></tr>
+            <tr>
+              <td colspan="2"><strong>TOTAL GENERAL</strong></td>
+              <td><strong>974</strong></td>
+              <td><strong>58,440</strong></td>
+              <td><strong>16/11/26</strong></td>
+              <td><strong>58,440</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="hueco-imagen">
+        <strong>Captura de pantalla del registro en Excel</strong>
+        <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 4.46.12 PM.jpeg" alt="Captura de pantalla de la tabla de registro de latas en Excel" />
+      </div>
+
+      <!-- Función JS 2: Calculadora de latas -->
+      <div class="dinamica">
+        <h3>Calculadora rápida de latas por grupos</h3>
+        <div class="fila-controles">
+          <input type="number" id="cantA" min="0" placeholder="Latas Grupo 1" />
+          <input type="number" id="cantB" min="0" placeholder="Latas Grupo 2" />
+          <input type="number" id="cantC" min="0" placeholder="Latas Grupo 3" />
+          <button id="botonSumar" class="boton" type="button">Sumar latas</button>
+        </div>
+        <p id="totalSuma" class="salida">Suma actual: 0 latas</p>
+      </div>
+    </section>
+
+    <!-- 4. Organización de la recolección y venta de latas -->
+    <section id="organizacion" class="bloque">
+      <h2>4. Organización de la recolección y venta de latas</h2>
+      <p>
+        La dinámica de recolección se diseñó bajo un enfoque de <strong>economía circular comunitaria</strong>:
+        en lugar de desechar las latas de aluminio como basura, los 33 grupos participantes de distintas
+        carreras recuperaron el material y lo transformaron en recursos económicos —alcanzando un total de
+        <strong>$26,931</strong> recaudados en la venta de latas— que regresan directamente al plantel para
+        adquirir mobiliario para el exterior de las aulas.
+      </p>
+
+      <ul class="lista-simple">
+        <li>
+          <strong>Participación de los grupos escolares:</strong> Participaron 33 grupos de primer, tercer y
+          quinto semestre de carreras como Ciberseguridad, Electromecánica, Enfermería General, Inteligencia de
+          Negocios, Laboratorista Químico, Producción de Prendas de Vestir, Contabilidad, Programación y
+          Secretariado Ejecutivo Bilingüe.
+        </li>
+        <li>
+          <strong>Clasificación y almacenamiento de las latas:</strong> Se separó únicamente aluminio limpio y
+          vacío; las latas fueron aplastadas para reducir volumen y almacenadas en costales resistentes en un
+          punto asignado dentro de la escuela.
+        </li>
+        <li>
+          <strong>Organización de la entrega del material recolectado:</strong> En fechas establecidas, los grupos
+          entregaron sus aportaciones para contabilizar la participación estudiantil y actualizar la hoja de
+          cálculo.
+        </li>
+        <li>
+          <strong>Importancia del reciclaje y reutilización de materiales:</strong> Reciclar aluminio ahorra
+          energía, disminuye la contaminación del entorno escolar y fomenta hábitos ambientales responsables
+          entre los jóvenes.
+        </li>
+        <li>
+          <strong>Financiamiento del proyecto mediante la venta:</strong> Los <strong>$26,931</strong> recaudados en
+          la venta de latas permiten financiar la adquisición de mobiliario para el exterior de las aulas.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 5. Venta de materiales y obtención de recursos -->
+    <section id="venta" class="bloque">
+      <h2>5. Venta de materiales y obtención de recursos</h2>
+      <p>
+        Con la venta de las latas recolectadas por la comunidad del CBTIS No. 5 se lograron recaudar
+        <strong>$26,931</strong>. Este recurso económico se pretende destinar a la adquisición de
+        <strong>mobiliario para el exterior de las aulas</strong>, mejorando las zonas donde el alumnado convive,
+        estudia y descansa fuera del salón de clases.
+      </p>
+
+      <div class="columnas-3">
+        <div class="hueco-imagen">
+          <strong>Material recolectado</strong>
+          <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 4.13.11 PM.jpeg" alt="Costales con latas de aluminio recolectadas" />
+          <p class="nota-pequena">Acopio de latas de aluminio clasificadas y compactadas por los grupos.</p>
+        </div>
+        <div class="hueco-imagen">
+          <strong>Entrega y venta en acopio</strong>
+          <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 4.51.14 PM.jpeg" alt="Pesaje y venta del material reciclable" />
+          <p class="nota-pequena">Venta de latas con la que se reunieron $26,931 para el proyecto.</p>
+        </div>
+        <div class="ficha">
+          <h3>Aprovechamiento de recursos</h3>
+          <p>
+            El monto de <strong>$26,931</strong> recaudado en la venta de latas se pretende utilizar para
+            adquirir mobiliario para el exterior de las aulas del CBTIS No. 5.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Diseño de los espacios de convivencia -->
+    <section id="diseno" class="bloque">
+      <h2>6. Diseño de los espacios de convivencia</h2>
+      <p>
+        Las propuestas de mobiliario contemplan el uso de <strong>material de fierro</strong> debido a su alta
+        resistencia estructural, bajo mantenimiento y durabilidad frente al uso diario y las condiciones
+        climáticas al aire libre, con el fin de equipar el exterior de las aulas con los recursos reunidos
+        ($26,931) y generar zonas donde los estudiantes puedan descansar, leer, comer, realizar tareas y convivir.
+      </p>
+
+      <ul class="lista-simple">
+        <li>
+          <strong>Mobiliario y distribución:</strong> Bancas y mesas con estructura de fierro para el exterior de
+          las aulas, ubicadas en puntos estratégicos para facilitar la convivencia y el estudio.
+        </li>
+        <li>
+          <strong>Bocetos, maquetas y diseños digitales:</strong> Se elaboraron trazos preliminares para definir
+          la colocación del mobiliario exterior sin obstaculizar el paso entre salones.
+        </li>
+      </ul>
+
+      <div class="columnas-2">
+        <div class="hueco-imagen">
+          <strong>Boceto y distribución del área</strong>
+          <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 5.01.41 PM.jpeg" alt="Boceto de distribución de mesas y bancas" />
+          <p class="nota-pequena">Propuesta de distribución exterior.</p>
+        </div>
+        <div class="hueco-imagen">
+          <strong>Diseño de mobiliario en fierro</strong>
+          <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 5.02.00 PM.jpeg" alt="Diseño de mesa y banca con estructura de fierro" />
+          <p class="nota-pequena">Estructura de fierro resistente diseñada para el exterior.</p>
+        </div>
+      </div>
+
+      <!-- Función JS 3: Encuesta sobre el espacio preferido -->
+      <div class="dinamica">
+        <h3>Encuesta estudiantil: ¿Qué espacio prefieres en el plantel?</h3>
+        <div class="fila-controles">
+          <button class="boton boton-voto" data-zona="Lectura y estudio" type="button">Lectura y estudio</button>
+          <button class="boton boton-voto" data-zona="Descanso y charla" type="button">Descanso y charla</button>
+          <button class="boton boton-voto" data-zona="Alimentos y juegos" type="button">Alimentos y juegos</button>
+        </div>
+        <p id="conteoVotos" class="salida">
+          Lectura y estudio: 0 | Descanso y charla: 0 | Alimentos y juegos: 0
+        </p>
+      </div>
+    </section>
+
+    <!-- 7. Evidencias reales -->
+    <section id="evidencias" class="bloque">
+      <h2>7. Evidencias reales: "Espacios que nos unen en el CBTIS No. 5"</h2>
+      <p>Registro fotográfico de las actividades desarrolladas por la comunidad escolar durante el proyecto.</p>
+
+      <div class="columnas-3">
+        <div class="ficha">
+          <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 4.13.10 PM (1).jpeg" alt="Recolección de latas de aluminio por estudiantes" class="foto-ficha" />
+          <p><strong>1. Recolección de latas:</strong> Estudiantes del CBTIS No. 5 reuniendo latas de aluminio para alcanzar los $26,931 recaudados.</p>
+        </div>
+        <div class="ficha">
+          <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 4.57.16 PM.jpeg" alt="Organización y conteo de materiales" class="foto-ficha" />
+          <p><strong>2. Organización y entrega:</strong> Revisión, conteo y almacenamiento ordenado del material reciclable con apoyo docente.</p>
+        </div>
+        <div class="ficha">
+          <img src="d:\MODULO 4\espacio que nos une\WhatsApp Image 2026-12-10 at 4.59.56 PM.jpeg" alt="Acondicionamiento de áreas de convivencia" class="foto-ficha" />
+          <p><strong>3. Acondicionamiento de espacios:</strong> Preparación de áreas exteriores de las aulas para recibir el nuevo mobiliario.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Reflexión personal -->
+    <section id="reflexion" class="bloque">
+      <h2>8. Reflexión personal</h2>
+      <p>
+        Contar con espacios adecuados para convivir dentro de la escuela es muy importante porque permite que el
+        alumnado tenga lugares cómodos y funcionales para descansar, leer, hacer tareas, comer y convivir
+        afuera de las aulas. Ver que la venta de latas reunió <strong>$26,931</strong> para adquirir mobiliario
+        para el exterior de las aulas muestra cómo el reciclaje ayuda a cuidar el medio ambiente y, al mismo
+        tiempo, se convierte en un beneficio directo para la comunidad del CBTIS No. 5.
+      </p>
+      <p>
+        Trabajar en equipo fortalece valores como el respeto, la responsabilidad, la colaboración y el sentido
+        de pertenencia, beneficiando a toda la comunidad escolar que utiliza diariamente las áreas exteriores
+        del plantel.
+      </p>
+
+      <div class="cierre-frase">
+        “Cuidar y valorar cada rincón que construimos juntos es mantener vivos los Espacios que nos unen.”
+      </div>
+
+      <!-- Función JS 4: Contador de personas que consideran importante el proyecto -->
+      <div class="dinamica">
+        <h3>Contador de apoyo comunitario</h3>
+        <div class="fila-controles">
+          <button id="botonApoyar" class="boton" type="button">Considero importante este proyecto</button>
+        </div>
+        <p id="textoApoyo" class="salida">Personas que consideran importante el proyecto: 0</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    Proyecto PAEC "Espacios que nos unen" · CBTIS No. 5
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
